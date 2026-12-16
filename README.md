@@ -1,6 +1,7 @@
 # Safe debt capacity when the pricing law can change
 
 Tohid Atashbar. Version 1.0, 16 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25307239 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25307240
 
 ## What this is
 
