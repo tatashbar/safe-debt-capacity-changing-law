@@ -1,0 +1,49 @@
+Certified computations for the examples (log utility, alpha = 1/6, C = 4.85,
+a_j = 1.076^j, e_0 = 1/2, e_6 = 1/4, adoption scale u = 1).
+
+EXAMPLE 1: laws A and B (transfer of 0.15 between outcomes 0 and 6)
+  A beats B exactly when v > 4(q^6-1) = [2.207741434, 2.207741434]
+  rectangular capacity m_rect in [2.260921316, 2.260921326]
+  (strict SAFE from the lower issue after 8 slow steps, strict trap from the upper after 9)
+  every adoption issue in [2.260921316, 2.260921326] starts in the region U: True
+  date 0: m in [2.260921316, 2.260921326], v in [2.457558491, 2.457558504]; v > 4(q^6-1)
+  date 1: m in [2.376877759, 2.376877778], v in [2.104729963, 2.104729982]; v < 4(q^6-1)
+  A is the unique winner at date 0 and B at date 1 (hence at all later dates): True
+  number of blocks L = 2: one change of law reproduces the rectangular capacity
+  debt share of saving at adoption: lambda_rect in [0.55770243, 0.55770244]
+  capacity against the fixed law A alone in [2.26736279, 2.26736288]
+  capacity against the fixed law B alone in [2.26819897, 2.26819906]
+  no-change capacity m_0 >= 2.26730 (cover of the segment [A, B] by 40 cells)
+  no-change capacity m_0 <= 2.26736288 (capacity against A alone)
+  penalty of ignoring the change: m_0 - m_rect in [0.006378, 0.006442]
+                                lambda_0 - lambda_rect in [0.001244, 0.001257]
+  Theorem 3 bound for K = 0: log m_0 - log m_rect <= 0.0130689 (numerator 0.0204625, product 1.56575)
+  computed value: log m_0 - log m_rect <= 0.0028451
+
+EXAMPLE 2: add P2 (B with 1e-6 moved from outcome 0 to outcome 5,
+           e_5 = 1/2 - (q^5-1)/2.07, so P2 beats B exactly when v < 2.07)
+  rectangular capacity m_rect in [2.26078218803, 2.26078218810]
+  every adoption issue in [2.26078218803, 2.26078218810] starts in the region U: True
+  date 0: m in [2.260782188, 2.260782188], v in [2.457684532, 2.457684532]; v > 4(q^6-1), v > 2.07
+  date 1: m in [2.376733595, 2.376733595], v in [2.104854357, 2.104854357]; v < 4(q^6-1), v > 2.07
+  date 2: m in [2.401445093, 2.401445094], v in [2.033579894, 2.033579895]; v < 4(q^6-1), v < 2.07
+  winners A (date 0), B (date 1), P2 (date 2 and later): True
+  number of blocks L = 3: two changes are needed, and m_1 > m_2 = m_rect
+  one-change schedule A then B rejects every issue >= 2.26078219404
+  hence 0 < m_1 - m_rect <= 6.010E-9
+  Theorem 3 bound for K = 0: log m_K - log m_rect <= 0.0130671
+  Theorem 3 bound for K = 1: log m_K - log m_rect <= 0.0011205
+
+EXAMPLE 3 (Proposition 3 with N = 3): add outcome 7 with a_7 = 1.0005 and
+           e_7 = 1/2 - 0.0005/2.025 (it beats outcome 0 exactly when v < 2.025);
+           every old law gives it mass 1e-7 (taken from outcome 0), and
+           P3 moves a further 1e-7 from outcome 0 to outcome 7 of P2
+  rectangular capacity m_rect in [2.26078218803, 2.26078218810]
+  every adoption issue in [2.26078218803, 2.26078218810] starts in the region U: True
+  date 0: m in [2.260782188, 2.260782188], v in [2.457684532, 2.457684532]; v > 4(q^6-1), v > 2.07, v > 2.025
+  date 1: m in [2.376733595, 2.376733595], v in [2.104854357, 2.104854357]; v < 4(q^6-1), v > 2.07, v > 2.025
+  date 2: m in [2.401445093, 2.401445094], v in [2.033579894, 2.033579895]; v < 4(q^6-1), v < 2.07, v > 2.025
+  date 3: m in [2.40693062, 2.40693062], v in [2.018096886, 2.018096886]; v < 4(q^6-1), v < 2.07, v < 2.025
+  winners A, B, P2, P3 at dates 0, 1, 2, 3 (P3 later): True
+  number of blocks L = 4: exactly three changes are needed
+
